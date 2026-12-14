@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/msl3hsy.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Homestead <span>Properties</span></a>
+
+        <nav>
+            <a class="home-nav" href="index.html">Home</a>
+            <a href="#">Properties</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button">Get in Touch</button>
+            <i id="contact-font" class="fa-solid fa-circle-user"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-main">
+                <div class="hero-text">
+                    <h1>Find a Place You’ll Love to Call Home.</h1>
+                    <p>Discover exceptional architectural residences, bespoke estates, and prime urban sanctuaries
+                        curated by our premier property advisors.</p>
+                    <button type="button">Explore Properties <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+
+                <div class="hero-image">
+                    <img src="./images/hero-image.jpg" alt="Modern glass house with a pool at dusk">
+                </div>
+            </div>
+
+            <div class="hero-footer">
+                <article>
+                    <h3><img src="./images/location.svg" alt=""> LOCATION</h3>
+                    <article class="inner-article">
+                        <p>All Prime Destinations <i class="fa-solid fa-angle-down"></i></p>
+                    </article>
+                </article>
+
+                <article>
+                    <h3><img src="./images/property-type.svg" alt=""> PROPERTY TYPE</h3>
+                    <article class="inner-article">
+                        <p>All Architectural Types <i class="fa-solid fa-angle-down"></i></p>
+                    </article>
+                </article>
+
+                <article>
+                    <h3><img src="./images/price-range.svg" alt=""> PRICE RANGE</h3>
+                    <article class="inner-article">
+                        <p>Any Price Tier <i class="fa-solid fa-angle-down"></i></p>
+                    </article>
+                </article>
+
+                <button type="button"><img src="./images/search.svg" alt="">Search</button>
+            </div>
+        </section>
+
+        <section class="portfolio-section">
+            <p class="eyebrow"><img src="./images/curated-portfolio.svg" alt=""> CURATED PORTFOLIO</p>
+
+            <div class="portfolio-header">
+                <div>
+                    <h2>Featured Residences</h2>
+                    <p>Handpicked architectural homes crafted for distinguished living across the
+                        world’s most sought-after enclaves.</p>
+                </div>
+
+                <div class="portfolio-buttons">
+                    <button type="button" class="all-button">All (18)</button>
+                    <button type="button" class="give-button">For Sale (12)</button>
+                    <button type="button" class="give-button">For Rent (6)</button>
+                </div>
+            </div>
+
+            <div class="house-display">
+                <article class="house-card">
+                    <img class="house-image" src="./images/glsss-pavillion-villa.png" alt="The Glass Pavilion Villa">
+                    <span class="badge">FOR SALE</span>
+                    <button type="button" class="favourite"><img src="./images/favourite.svg"
+                            alt="Add to favourites"></button>
+
+                    <div class="house-info">
+                        <div class="price-status">
+                            <h4>$6,850,000</h4>
+                            <p class="status">ACTIVE</p>
+                        </div>
+                        <h3>The Glass Pavilion Villa</h3>
+                        <p class="location"><img src="./images/location.svg" alt="">Sonoma Valley, California</p>
+                        <div class="house-details">
+                            <p>5 <span>BEDS</span></p>
+                            <p>6 <span>BATHS</span></p>
+                            <p>6,400 <span>SQ FT</span></p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="house-card">
+                    <img class="house-image" src="./images/horizon-ridge.png" alt="The Horiszon Ridge Hillside Estate">
+                    <span class="badge">FOR SALE</span>
+                    <button type="button" class="favourite"><img src="./images/favourite.svg"
+                            alt="Add to favourites"></button>
+
+                    <div class="house-info">
+                        <div class="price-status">
+                            <h4>$9,200,000</h4>
+                            <p class="status">ACTIVE</p>
+                        </div>
+                        <h3>The Horiszon Ridge Hillside Estate</h3>
+                        <p class="location"><img src="./images/location.svg" alt="">Bel Air, Los Angeles, CA</p>
+                        <div class="house-details">
+                            <p>6 <span>BEDS</span></p>
+                            <p>7 <span>BATHS</span></p>
+                            <p>8,100 <span>SQ FT</span></p>
+                        </div>
+                    </div>
+                </article>
+
+
+
+                <article class="house-card">
+                    <img class="house-image" src="./images/skylight-penthouse.png" alt="The Skylight Penthouse">
+                    <span class="badge badge-rent">FOR RENT</span>
+                    <button type="button" class="favourite"><img src="./images/favourite.svg"
+                            alt="Add to favourites"></button>
+
+                    <div class="house-info">
+                        <div class="price-status">
+                            <h4>$28,000 <span>/ mo</span></h4>
+                            <p class="status">LEASE</p>
+                        </div>
+                        <h3>The Skylight Penthouse</h3>
+                        <p class="location"><img src="./images/location.svg" alt="">Tribeca, New York, NY</p>
+                        <div class="house-details">
+                            <p>3 <span>BEDS</span></p>
+                            <p>3.5 <span>BATHS</span></p>
+                            <p>3,850 <span>SQ FT</span></p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="house-card">
+                    <img class="house-image" src="./images/nordic-atelier.png" alt="The Nordic Atelier Residence">
+                    <span class="badge">FOR SALE</span>
+                    <button type="button" class="favourite"><img src="./images/favourite.svg"
+                            alt="Add to favourites"></button>
+
+                    <div class="house-info">
+                        <div class="price-status">
+                            <h4>$6,850,000</h4>
+                            <p class="status">ACTIVE</p>
+                        </div>
+                        <h3>The Nordic Atelier Residence</h3>
+                        <p class="location"><img src="./images/location.svg" alt="">Aspen Highlands, Colorado</p>
+                        <div class="house-details">
+                            <p>4 <span>BEDS</span></p>
+                            <p>4 <span>BATHS</span></p>
+                            <p>4,200 <span>SQ FT</span></p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <button type="button" class="view-all"><span>View All 42 Properties</span><img
+                    src="./images/right-down-arrow.svg" alt=""></button>
+        </section>
+
+        <section class="philosophy-section">
+            <div class="left-div">
+                <div class="philosophy-image-wrapper"><img src="./images/philosophy-section.png"
+                        alt="Philosophy section image"></div>
+                <article class="philosophy-image-article">
+                    <div class="star-div">
+                        <img src="./images/star.svg" alt="">
+                    </div>
+                    <div>
+                        <h3>18+ Years</h3>
+                        <p>Of Architectural Excellence &amp; Discreet Brokerage</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="right-div">
+                <h3><img src="./images/question-matk.svg" alt="">OUR PHILOSOPHY</h3>
+                <h2>Redefining Luxury Real Estate Through Vision and Integrity.</h2>
+
+                <p>Homestead Properties was founded on a singular conviction: that a
+                    residence is more than an asset—it is the physical manifestation of how life
+                    unfolds at its highest aesthetic and emotional register.</p>
+
+                <p>We operate not as transactional agents, but as private architectural curators
+                    and wealth advisors. Every property within our monograph undergoes
+                    rigorous architectural evaluation, from natural light orientation and material
+                    authenticity to structural heritage and long-term liquidity.</p>
+
+                <article class="ratings">
+                    <div>
+                        <h4>$1.4B+</h4>
+                        <p>CLOSED VOLUME</p>
+                    </div>
+                    <div>
+                        <h4 id="yellow-h">99.2%</h4>
+                        <p>CLIENT SATISFACTION</p>
+                    </div>
+                    <div>
+                        <h4>18+</h4>
+                        <p>YEARS ADVISORY</p>
+                    </div>
+                </article>
+
+                <div class="cta-buttons">
+                    <button type="button" class="learn-more">Learn More About Our Team</button>
+                    <button type="button" class="founders">Meet Our Founders</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us">
+            <div class="why-title">
+                <p class="eyebrow"><img src="./images/small-star.svg" alt="">The Homestead Advantage</p>
+                <h2>Why Discerning Buyers Choose Us</h2>
+                <p class="subtitle">An elevated real estate experience guided by market intelligence and bespoke
+                    service.</p>
+            </div>
+
+            <div class="why-cards">
+                <article>
+                    <div class="icon-box"><img src="./images/trusted.svg" alt=""></div>
+                    <h3>Unmatched Market Expertise</h3>
+                    <p>In-depth valuation analysis, off-market private listings, and localized micro-market intelligence
+                        across luxury corridors.</p>
+                </article>
+
+                <article>
+                    <div class="icon-box"><img src="./images/white-glove.svg" alt=""></div>
+                    <h3>Bespoke White-Glove Advisory</h3>
+                    <p>A dedicated senior advisor tailored to your family's lifestyle, architectural taste, and
+                        long-range portfolio goals.</p>
+                </article>
+
+                <article>
+                    <div class="icon-box"><img src="./images/architectural.svg" alt=""></div>
+                    <h3>Architectural &amp; Design Curation</h3>
+                    <p>Every home in our collection is vetted for exceptional craftsmanship, spatial harmony, and
+                        enduring architectural pedigree.</p>
+                </article>
+
+                <article>
+                    <div class="icon-box"><img src="./images/lock.svg" alt=""></div>
+                    <h3>Discreet &amp; Confidential Service</h3>
+                    <p>Seamless, private transactions conducted with the utmost confidentiality for high-net-worth
+                        individuals and family offices.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div>
+                <div class="contact-title">
+                    <img src="./images/dot.svg" alt="fullstop">
+                    <p>DIRECT PRIVATE ADVISORY</p>
+                </div>
+
+                <h2>Ready to Find Your Dream <span>Home?</span></h2>
+
+                <p class="description">Whether you are looking to acquire a signature estate or list a rare
+                    architectural gem, our team of seasoned advisors is here to guide you with discretion and insight.
+                </p>
+
+                <div class="contact-btns">
+                    <button>Contact Our Agents<i class="fa-solid fa-arrow-right"></i></button>
+                    <button id="private-btn">Request Private Consultation</button>
+                </div>
+
+                <div class="call-div">
+                    <img src="./images/call.svg" class="phone-svg" alt="phone">
+                    <p>Prefer to call directly? Speak with an advisor at <a class="phone-number"
+                            href="tel:+18004663783">+1 (800) 466-3783</a></p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>Homestead Properties</h2>
+                    <p>Curators of exceptional architectural residences and private estates with uncompromising
+                        integrity and discrete advisory.</p>
+                </div>
+
+                <nav class="footer-links" >
+                    <h3 id="quick-links-h3">Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Properties</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <address class="footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><img src="./images/location.svg" alt=""><span>740 Park Avenue, Floor 18, New York, NY
+                                10021</span></li>
+                        <li><img src="./images/phone.svg" alt=""><a href="tel:+12125550198">+1 (212) 555–0198</a></li>
+                        <li><img src="./images/mail.svg" alt=""><a
+                                href="#" >concierge@homesteadproperties.com</a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Homestead Properties. All rights reserved. Architectural Monographs &amp; Luxury Brokerage.
+                </p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Representation</a>
+                    <a href="#">Equal Housing Opportunity</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>

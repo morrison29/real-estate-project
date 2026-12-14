@@ -1,0 +1,115 @@
+.why-choose-us{
+    padding: 2rem var(--page-padding);
+}
+.why-title{
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+}
+.why-title h2{
+    font-family: var(--font-one);
+    font-weight: 400;
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+    color: var(--primary-color);
+}
+.subtitle{
+    font-family: var(--font-two);
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0px;
+    color: var(--tertiary-color);
+}
+
+.why-cards{
+    display: flex;
+    gap: 16px;
+}
+.why-cards article{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 24px;
+    border-radius: 14px;
+    background-color: var(--hero-footer-color);
+    border: 1px solid var(--hero-article-border-color);
+}
+
+.why-cards > article > div{
+    background-color: var(--pink-background);
+    color: var(--secondary-colour);
+    width: fit-content;
+    height: fit-content;
+    padding: 1rem ;
+    border-radius: 10px;   
+}
+.why-cards > article > div img{
+    width: 24px;
+    height: 24px;
+}
+#white-svg{
+    background-color: var(--button-background);
+}
+
+.why-cards > article h3{
+    font-family: var(--font-two);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    letter-spacing: -0.18px;
+    line-height: 1.45;
+    margin: 0;
+}
+.why-cards > article p{
+    color: var(--tertiary-color);
+    font-family: var(--font-two);
+    font-weight: 400;
+    font-size: 0.9rem;
+    letter-spacing: 0px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 1024px){
+    .why-choose-us{
+        padding: 2rem var(--page-padding);
+    }
+    .why-title{
+        margin-bottom: 1.75rem;
+    }
+    .why-title h2{
+        font-size: 1.5rem;
+        letter-spacing: -0.5px;
+    }
+    .subtitle{
+        font-size: 0.7rem;
+    }
+    .why-cards{
+        gap: 0.6rem;
+    }
+    .why-cards article{
+        gap: 0.5rem;
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    .why-cards > article > div{
+        padding: 0.5rem;
+        border-radius: 8px;
+    }
+    .why-cards > article > div img{
+        width: 16px;
+        height: 16px;
+    }
+    .why-cards > article h3{
+        font-size: 0.75rem;
+        line-height: 1.4;
+    }
+    .why-cards > article p{
+        font-size: 0.65rem;
+        line-height: 1.6;
+    }
+}

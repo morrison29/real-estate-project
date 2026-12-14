@@ -1,0 +1,304 @@
+.portfolio-section{
+    padding: 3rem var(--page-padding);
+    background-color: var(--portfolio-background-color);
+}
+
+.eyebrow{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-colour);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+.eyebrow img{
+    width: 14px;
+    height: 14px;
+}
+
+.portfolio-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.portfolio-header h2{
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-family: "liberation-serif", serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 1.1;
+}
+.portfolio-header p{
+    max-width: 32rem;
+    color: var(--tertiary-color);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Filter pill */
+.portfolio-buttons{
+    display: flex;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    background-color: var(--portfolio-article-background-color);
+    border: 1px solid var(--hero-article-border-color);
+    border-radius: 999px;
+}
+.all-button,
+.give-button{
+    padding: 0.6rem 1.25rem;
+    border: none;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.all-button{
+    background-color: var(--secondary-colour);
+    color: var(--white);
+}
+.give-button{
+    background-color: transparent;
+    color: var(--tertiary-color);
+}
+
+/* Cards */
+.house-display{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+.house-card{
+    position: relative;
+    overflow: hidden;
+    background-color: var(--white);
+    border: 1px solid var(--hero-article-border-color);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(43, 36, 33, 0.06);
+}
+.house-image{
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+}
+.badge{
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: 0.3rem 0.75rem;
+    background-color: var(--secondary-colour);
+    color: var(--white);
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+.badge-rent{
+    background-color: #D9A25E;
+    color: #4A2E12;
+}
+.favourite{
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    background-color: var(--white);
+    border: none;
+    border-radius: 50%;
+}
+.favourite img{
+    width: 16px;
+    height: 16px;
+}
+
+.house-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 1rem 1.25rem;
+}
+.price-status{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price-status h4{
+    color: var(--primary-color);
+    font-family: "liberation-serif", serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+.price-status h4 span{
+    color: var(--tertiary-color);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+}
+.status{
+    color: var(--secondary-colour);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+}
+.house-info h3{
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 600;
+}
+.location{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--tertiary-color);
+    font-size: 0.8rem;
+}
+.location img{
+    width: 12px;
+    height: 12px;
+}
+
+.house-details{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 0.5rem;
+    padding: 0.6rem 0.75rem;
+    background-color: var(--hero-article-background-color);
+    border: 1px solid var(--hero-article-border-color);
+    border-radius: 8px;
+}
+.house-details p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 500;
+}
+.house-details span{
+    color: #8B7267;
+    font-size: 0.6rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+
+/* View all */
+.view-all{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: fit-content;
+    margin: 3rem auto 0;
+    padding: 0.85rem 1.75rem;
+    background-color: var(--hero-article-background-color);
+    border: 1px solid var(--hero-article-border-color);
+    border-radius: 999px;
+}
+.view-all span{
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.view-all img{
+    width: 14px;
+    height: 14px;
+}
+
+/* Tablet */
+@media (max-width: 1024px){
+    .portfolio-section{
+        padding: 2rem var(--page-padding);
+    }
+    .eyebrow{
+        font-size: 0.6rem;
+    }
+    .portfolio-header{
+        gap: 1rem;
+        margin-bottom: 1.25rem;
+    }
+    .portfolio-header h2{
+        font-size: 1.5rem;
+    }
+    .portfolio-header p{
+        max-width: 24rem;
+        font-size: 0.7rem;
+    }
+    .all-button,
+    .give-button{
+        padding: 0.4rem 0.8rem;
+        font-size: 0.6rem;
+    }
+    .house-display{
+        gap: 0.75rem;
+    }
+    .house-card{
+        border-radius: 8px;
+    }
+    .house-image{
+        height: 7.5rem;
+    }
+    .badge{
+        top: 0.6rem;
+        left: 0.6rem;
+        padding: 0.2rem 0.5rem;
+        font-size: 0.5rem;
+    }
+    .favourite{
+        top: 0.5rem;
+        right: 0.5rem;
+        width: 24px;
+        height: 24px;
+    }
+    .favourite img{
+        width: 11px;
+        height: 11px;
+    }
+    .house-info{
+        gap: 0.35rem;
+        padding: 0.75rem;
+    }
+    .price-status h4{
+        font-size: 1.05rem;
+    }
+    .price-status h4 span{
+        font-size: 0.55rem;
+    }
+    .status{
+        font-size: 0.5rem;
+    }
+    .house-info h3{
+        font-size: 0.75rem;
+    }
+    .location{
+        gap: 0.25rem;
+        font-size: 0.6rem;
+    }
+    .location img{
+        width: 10px;
+        height: 10px;
+    }
+    .house-details{
+        margin-top: 0.25rem;
+        padding: 0.4rem 0.5rem;
+    }
+    .house-details p{
+        font-size: 0.75rem;
+    }
+    .house-details span{
+        font-size: 0.5rem;
+    }
+    .view-all{
+        margin-top: 2rem;
+        padding: 0.6rem 1.25rem;
+    }
+    .view-all span{
+        font-size: 0.75rem;
+    }
+}

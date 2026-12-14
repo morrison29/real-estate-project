@@ -1,0 +1,61 @@
+@import url(./styles/header.css);
+@import url(./styles/hero.css);
+@import url(./styles/portfolio.css);
+@import url(./styles/philosophy.css);
+@import url(./styles/why.css);
+@import url(./styles/contact.css);
+@import url(./styles/footer.css);
+
+:root{
+    --primary-color: #2B2421;
+    --secondary-colour: #C85A17;
+    --tertiary-color: #6E635C;
+    --white: #FFFFFF;
+    --cream: #FDFBF7;
+    --page-padding: 5rem;
+    --hero-background-color: #1B1715;
+    --hero-h2-color: #FDFBF7;
+    --hero-p-color: #F7F3EE;
+    --hero-footer-color: #FDFBF7; 
+    --hero-article-background-color: #F5F3EF;
+    --hero-article-border-color: #E5DCD2;
+    --hero-article-h3-color: #574239;
+    --hero-inner-article-border-color: #6B7280;
+    --portfoli0-background-color: #FBF9F5;
+    --portfolio-article-background-color: #EFEEEA;
+    --button-background: #EAE8E4;
+    --pink-background: #FFDBCB;
+    --font-one: "liberation-serif", serif;
+    --font-two: "Plus Jakarta Sans", sans-serif;
+    --font-three: "Playfair Display", serif;
+    --contact-title-color: #DDA15E; 
+    
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: var(--cream);
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+button{
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Tablet: every section reads --page-padding, so one change shrinks them all */
+@media (max-width: 1024px){
+    :root{
+        --page-padding: 3rem;
+    }
+}
